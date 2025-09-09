@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects | SESERO Engineering & Construction</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/projects.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="https://via.placeholder.com/40x40" alt="SESERO Logo">
+                    <h1>SESERO ENGINEERING</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </ul>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Projects</h1>
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Portfolio</h2>
+                <p>Explore our completed projects that showcase our expertise in civil engineering and construction</p>
+            </div>
+            
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="education">Education</button>
+                <button class="filter-btn" data-filter="health">Health</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="solar">Solar</button>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Commercial Building, Ntungano Town -->
+                <div class="project-card" data-category="commercial" data-project="1">
+                    <img src="assets/images/HOUSE" alt="Commercial Building">
+                    <div class="project-overlay">
+                        <h3>Commercial Building, Ntungano Town</h3>
+                        <p>Modern commercial complex construction</p>
+                    </div>
+                </div>
+                
+                <!-- Anatomy Block, Ndejje University -->
+                <div class="project-card" data-category="education" data-project="2">
+                    <img src="assets/images/ANATOMY BLOCK.jpg" alt="University Block">
+                    <div class="project-overlay">
+                        <h3>Anatomy Block, Ndejje University</h3>
+                        <p>Subcontract for university facility</p>
+                    </div>
+                </div>
+                
+                <!-- Hostel Block, Kakoba-Mbarara -->
+                <div class="project-card" data-category="residential" data-project="3">
+                    <img src="assets/images/ROOM" alt="Hostel Block">
+                    <div class="project-overlay">
+                        <h3>Hostel Block, Kakoba-Mbarara</h3>
+                        <p>Student accommodation construction</p>
+                    </div>
+                </div>
+                
+                <!-- Apartments, Namugogo -->
+                <div class="project-card" data-category="residential" data-project="4">
+                    <img src="assets/images/SWIMMING POOL" alt="Apartments">
+                    <div class="project-overlay">
+                        <h3>Apartments, Namugogo</h3>
+                        <p>Luxury residential development</p>
+                    </div>
+                </div>
+                
+                <!-- Rukungiri Solar Foundation -->
+                <div class="project-card" data-category="solar" data-project="5">
+                    <img src="assets/images/SOLAR" alt="Solar Project">
+                    <div class="project-overlay">
+                        <h3>ATC 609324 Rukungiri Solar</h3>
+                        <p>Foundation rectification work</p>
+                    </div>
+                </div>
+                
+                <!-- Mahyoro Solar Foundation -->
+                <div class="project-card" data-category="solar" data-project="6">
+                    <img src="assets/images/SOLARR" alt="Solar Project">
+                    <div class="project-overlay">
+                        <h3>609225 Mahyoro Solar</h3>
+                        <p>Foundation rectification project</p>
+                    </div>
+                </div>
+                
+                <!-- Rwekubo Health Center -->
+                <div class="project-card" data-category="health" data-project="7">
+                    <img src="assets/images/SITTING ROOM" alt="Health Center">
+                    <div class="project-overlay">
+                        <h3>Isolation Units, Rwekubo HC4</h3>
+                        <p>Health facility construction</p>
+                    </div>
+                </div>
+                
+                <!-- Africa Coffee Park -->
+                <div class="project-card" data-category="commercial" data-project="8">
+                    <img src="assets/images/WHITE ROOM" alt="Exhibition Tent">
+                    <div class="project-overlay">
+                        <h3>Exhibition Tent, Africa Coffee Park</h3>
+                        <p>Commercial event structure</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Details Modals -->
+    <!-- Commercial Building, Ntungano Town -->
+    <div class="modal" id="project-1">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Commercial Building">
+            </div>
+            <div class="modal-body">
+                <h2 class="modal-title">Commercial Building, Ntungano Town</h2>
+                <div class="project-meta">
+                    <div class="meta-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Ntungano Town, Ntungano Town Council</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Completed: 2022</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-tags"></i>
+                        <span>Commercial Construction</span>
+                    </div>
+                </div>
+                <div class="project-description">
+                    <p>This modern commercial building project in Ntungano Town showcases our expertise in delivering high-quality commercial spaces. The structure features multiple retail units, office spaces, and common areas designed for optimal functionality and aesthetic appeal.</p>
+                    <p>Our team managed the entire construction process from foundation to completion, ensuring adherence to strict timelines while maintaining the highest quality standards. The building now serves as a vibrant commercial hub in the heart of Ntungano Town.</p>
+                    <h3>Project Highlights</h3>
+                    <ul>
+                        <li>Total floor area of 2,500 square meters</li>
+                        <li>Modern architectural design with energy-efficient features</li>
+                        <li>Completed 2 weeks ahead of schedule</li>
+                        <li>Utilized sustainable construction materials</li>
+                    </ul>
+                </div>
+                <h3>Project Gallery</h3>
+                <div class="project-gallery">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Construction Progress">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1600566752225-3f8e61d6f0a9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Building Interior">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Completed Building">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Anatomy Block, Ndejje University -->
+    <div class="modal" id="project-2">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="University Block">
+            </div>
+            <div class="modal-body">
+                <h2 class="modal-title">Anatomy Block, Ndejje University</h2>
+                <div class="project-meta">
+                    <div class="meta-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Ndejje University</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Completed: 2023</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-tags"></i>
+                        <span>Education Facility</span>
+                    </div>
+                </div>
+                <div class="project-description">
+                    <p>As subcontractors for this important educational project, we were responsible for the construction of the Anatomy Block at Ndejje University. This specialized facility required careful attention to detail to meet the unique needs of medical education.</p>
+                    <p>The project involved constructing laboratory spaces, lecture halls, and specialized anatomy rooms with proper ventilation and safety features. Our team worked closely with the university's technical team to ensure all specifications were met.</p>
+                    <h3>Project Highlights</h3>
+                    <ul>
+                        <li>Specialized ventilation systems for anatomy labs</li>
+                        <li>Custom-built demonstration areas for medical instruction</li>
+                        <li>Strict adherence to biomedical safety standards</li>
+                        <li>Completed within the university's academic calendar</li>
+                    </ul>
+                </div>
+                <h3>Project Gallery</h3>
+                <div class="project-gallery">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2072&q=80" alt="Lab Construction">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2072&q=80" alt="Lecture Hall">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hostel Block, Kakoba-Mbarara -->
+    <div class="modal" id="project-3">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Hostel Block">
+            </div>
+            <div class="modal-body">
+                <h2 class="modal-title">Hostel Block, Kakoba-Mbarara</h2>
+                <div class="project-meta">
+                    <div class="meta-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Kakoba, Mbarara</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Completed: 2022</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-tags"></i>
+                        <span>Student Accommodation</span>
+                    </div>
+                </div>
+                <div class="project-description">
+                    <p>This hostel block project in Kakoba, Mbarara provides comfortable and secure accommodation for students. The facility features 50 self-contained rooms, common areas, and study spaces designed to foster a conducive learning environment.</p>
+                    <p>Our construction approach focused on durability and low maintenance, using materials that would withstand heavy student use while remaining cost-effective. The project was completed on time for the academic year commencement.</p>
+                    <h3>Project Highlights</h3>
+                    <ul>
+                        <li>50 self-contained student rooms</li>
+                        <li>Common kitchen and laundry facilities</li>
+                        <li>Study lounge and recreational areas</li>
+                        <li>24/7 security features integrated into design</li>
+                    </ul>
+                </div>
+                <h3>Project Gallery</h3>
+                <div class="project-gallery">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1554469384-e58fac16e23a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Hostel Room">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Common Area">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>SESERO ENGINEERING</h3>
+                    <p>Striving for the better world of engineering through innovative solutions and sustainable practices.</p>
+                    <p>Dealers in construction and maintenance of civil engineering structures located in Kamuli-Kireka.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Construction of Civil Structures</a></li>
+                        <li><a href="#">Maintenance & Modification</a></li>
+                        <li><a href="#">Solar Foundation Projects</a></li>
+                        <li><a href="#">Commercial Buildings</a></li>
+                        <li><a href="#">Residential Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Kamuli-Kireka, Uganda</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>0704713166 / 0774482983</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info.sesero@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SESERO ENGINEERING COMPANY LIMITED. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+        });
+
+        // Theme Toggle
+        const themeToggle = document.getElementById('themeToggle');
+        const html = document.documentElement;
+
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = html.getAttribute('data-theme');
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            html.setAttribute('data-theme', newTheme);
+            
+            // Update icon
+            themeToggle.innerHTML = newTheme === 'dark' ? 
+                '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+            
+            // Save preference to localStorage
+            localStorage.setItem('theme', newTheme);
+        });
+
+        // Check for saved theme preference
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme) {
+            html.setAttribute('data-theme', savedTheme);
+            themeToggle.innerHTML = savedTheme === 'dark' ? 
+                '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+        }
+
+        // Project Filter
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Update active button
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                const filterValue = button.getAttribute('data-filter');
+                
+                // Filter projects
+                projectCards.forEach(card => {
+                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Project Modal Functionality
+        //const projectCards = document.querySelectorAll('.project-card');
+        const modals = document.querySelectorAll('.modal');
+        const closeButtons = document.querySelectorAll('.close-modal');
+
+        // Open modal when project card is clicked
+        projectCards.forEach(card => {
+            card.addEventListener('click', () => {
+                const projectId = card.getAttribute('data-project');
+                const modal = document.getElementById(`project-${projectId}`);
+                modal.style.display = 'block';
+                document.body.style.overflow = 'hidden'; // Prevent scrolling
+            });
+        });
+
+        // Close modal when X is clicked
+        closeButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const modal = button.closest('.modal');
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto'; // Allow scrolling
+            });
+        });
+
+        // Close modal when clicking outside content
+        window.addEventListener('click', (e) => {
+            if (e.target.classList.contains('modal')) {
+                e.target.style.display = 'none';
+                document.body.style.overflow = 'auto'; // Allow scrolling
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (navLinks.classList.contains('active')) {
+                        navLinks.classList.remove('active');
+                        mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
